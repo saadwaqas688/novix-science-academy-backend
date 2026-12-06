@@ -24,6 +24,7 @@ export const CHAPTERS: Record<string, Record<string, string[]>> = {
   computer: {
     '9': ['Computer Systems', 'Computational Thinking and Algorithms', 'Programming Fundamentals', 'Data and Analysis', 'Applications of Computer Science', 'Impacts of Computing', 'Entrepreneurship'],
     '10': ['Introduction to Programming', 'User Interaction', 'Conditional Logic', 'Data and Repetition', 'Functions'],
+    '11': ['Computer Systems', 'Computational Thinking and Algorithms', 'Programming Fundamentals', 'Data and Analysis', 'Application of Computer Science', 'Impacts of Computing', 'Digital Literacy', 'Entrepreneurship in Digital Age'],
   },
 };
 
