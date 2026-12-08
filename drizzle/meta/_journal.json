@@ -92,6 +92,13 @@
       "when": 1794024000000,
       "tag": "0012_cs11_chapters",
       "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "7",
+      "when": 1796745600000,
+      "tag": "0013_math12_chapters",
+      "breakpoints": true
     }
   ]
 }

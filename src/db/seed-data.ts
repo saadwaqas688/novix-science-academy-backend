@@ -20,6 +20,7 @@ export const CHAPTERS: Record<string, Record<string, string[]>> = {
   math: {
     '9': ['Real Numbers', 'Logarithms', 'Sets and Relations', 'Factorization and Algebraic Manipulation', 'Linear Equations and Inequalities', 'Trigonometry and Bearing', 'Coordinate Geometry', 'Geometry of Straight Lines', 'Geometry and Polygons', 'Practical Geometry', 'Basic Statistics'],
     '10': ['Complex Numbers', 'Quadratic Equations', 'Matrices and Determinants', 'Linear and Quadratic Inequalities', 'Algebraic Fractions', 'Functions and Graphs', 'Vectors in Plane', 'Application of Trigonometry', 'Chords and Arcs of a Circle', 'Tangents and Angles of a Circle', 'Practical Geometry of Circles', 'Basic Statistics'],
+    '12': ['Functions and Graphs', 'Limit, Continuity and Derivative', 'Integration', 'Differential Equations', 'Kinematics of Motion in a Straight Line', 'Analytical Geometry', 'Conic Section', 'Inverse Trigonometric Functions and Their Graphs', 'Solution of Trigonometric Equations', 'Numerical Methods'],
   },
   computer: {
     '9': ['Computer Systems', 'Computational Thinking and Algorithms', 'Programming Fundamentals', 'Data and Analysis', 'Applications of Computer Science', 'Impacts of Computing', 'Entrepreneurship'],
