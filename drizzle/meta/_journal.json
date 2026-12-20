@@ -99,6 +99,13 @@
       "when": 1796745600000,
       "tag": "0013_math12_chapters",
       "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "7",
+      "when": 1797760000000,
+      "tag": "0014_drop_note_highlights",
+      "breakpoints": true
     }
   ]
 }
