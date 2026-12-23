@@ -6,6 +6,7 @@ export const SUBJECTS = [
   { slug: 'chemistry', name: 'Chemistry', color: '#8b5cf6', icon: 'flask', sortOrder: 2 },
   { slug: 'math', name: 'Mathematics', color: '#0d9488', icon: 'sigma', sortOrder: 3 },
   { slug: 'computer', name: 'Computer Science', color: '#0284c7', icon: 'cpu', sortOrder: 4 },
+  { slug: 'biology', name: 'Biology', color: '#16a34a', icon: 'leaf', sortOrder: 5 },
 ];
 
 export const CHAPTERS: Record<string, Record<string, string[]>> = {
@@ -21,6 +22,9 @@ export const CHAPTERS: Record<string, Record<string, string[]>> = {
     '9': ['Real Numbers', 'Logarithms', 'Sets and Relations', 'Factorization and Algebraic Manipulation', 'Linear Equations and Inequalities', 'Trigonometry and Bearing', 'Coordinate Geometry', 'Geometry of Straight Lines', 'Geometry and Polygons', 'Practical Geometry', 'Basic Statistics'],
     '10': ['Complex Numbers', 'Quadratic Equations', 'Matrices and Determinants', 'Linear and Quadratic Inequalities', 'Algebraic Fractions', 'Functions and Graphs', 'Vectors in Plane', 'Application of Trigonometry', 'Chords and Arcs of a Circle', 'Tangents and Angles of a Circle', 'Practical Geometry of Circles', 'Basic Statistics'],
     '12': ['Functions and Graphs', 'Limit, Continuity and Derivative', 'Integration', 'Differential Equations', 'Kinematics of Motion in a Straight Line', 'Analytical Geometry', 'Conic Section', 'Inverse Trigonometric Functions and Their Graphs', 'Solution of Trigonometric Equations', 'Numerical Methods'],
+  },
+  biology: {
+    '9': ['The Science of Biology'],
   },
   computer: {
     '9': ['Computer Systems', 'Computational Thinking and Algorithms', 'Programming Fundamentals', 'Data and Analysis', 'Applications of Computer Science', 'Impacts of Computing', 'Entrepreneurship'],
